@@ -1,0 +1,19 @@
+img {
+  display: block; /* Images are inline by default, need to change to block */
+  margin-left: auto;
+  margin-right: auto;
+  /* Optional: set a width for the image to see the centering effect */
+  width: 50%;
+}
+.centered-container {
+  display: flex;
+  justify-content: center; 
+  border: 1px solid black;
+}
+ #upgradebutton{
+  position: fixed; 
+  bottom: 0;      
+  left: 0;        
+  margin: 10px;   
+  width: 200px;
+}
